@@ -3,6 +3,7 @@ import './js/note-modal';
 import './js/sidebar';
 import { gapiLoaded, gisLoaded } from './js/google-api.js';
 import './js/settings.js';
+import $ from 'jquery';
 
 window.addEventListener('load', () => {
     gapiLoaded();
